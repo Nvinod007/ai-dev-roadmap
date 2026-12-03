@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 .venv/
 venv/
+week5-6/data/chroma_db/

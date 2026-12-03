@@ -1,5 +1,6 @@
 {
   "code-runner.executorMap": {
     "python": "python3 -u"
-  }
+  },
+  "postman.settings.dotenv-detection-notification-visibility": false
 }
